@@ -1,0 +1,6 @@
+{
+  "name": "Architect.AI",
+  "description": "A high-performance AI system for generating complete application blueprints (UI, API, DB, Auth) from natural language instructions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Architect Engine", "Multi-stage Pipeline", "Auto-repair Engine"]
+}
